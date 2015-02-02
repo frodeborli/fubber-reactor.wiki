@@ -25,7 +25,7 @@ Assuming you've successfully installed Fubber Reactor in a working folder and st
     Starting Host Loop
     ```
 
-5. Navigate your browser to http://localhost:1337/ and you should see very basic error page.
+5. Navigate your browser to `http://localhost:1337/` and you should see very basic error page.
 
 6. Let's create our first page in the application server, by creating a file named `classes/CounterController.php` with the following contents:
 
