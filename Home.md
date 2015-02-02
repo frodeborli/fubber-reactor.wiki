@@ -18,14 +18,14 @@ The simplest way to configure Fubber Reactor is via [composer](getcomposer.org).
 
 ```json
 {
-    'app': {
-        'root': './routes',
-        'prefix': '/',
-        'class': 'DefaultApp'
+    "app": {
+        "root": "./routes",
+        "prefix": "/",
+        "class": "DefaultApp"
     },
-    'http': {
-        'host': 'localhost',
-        'port': 1337
+    "http": {
+        "host": "localhost",
+        "port": 1337
     }
 }
 ```
