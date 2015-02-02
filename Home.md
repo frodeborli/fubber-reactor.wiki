@@ -1,1 +1,1 @@
-Welcome to the fubber-reactor wiki!
+You'll find documentation to the left
