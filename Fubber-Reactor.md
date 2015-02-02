@@ -1,5 +1,3 @@
-# Fubber Reactor
-
 Fubber Reactor is a powerful PHP application server based on the fantastic [React PHP Project](www.reactphp.org). It supports long running blocking PHP scripts through forking, as well as the asynchronous event model adopted by node.js. In other words; you get the best of both worlds!
 
 ## Configuring Fubber Reactor
