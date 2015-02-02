@@ -1,8 +1,11 @@
 Assuming you've successfully installed Fubber Reactor in a working folder and started the server, please follow these steps to create your first application:
 
-1. Create a folder to place your class files.
+1. Create a folder to place your class files and routes.
 
-    `> mkdir classes`
+    ```sh
+    > mkdir classes
+    > mkdir routes
+    ```
 
 2. Add the class folder to the composer autoloader by editing the `composer.json` file. Add the following section:
     ```json
