@@ -25,7 +25,7 @@ The simplest way to configure Fubber Reactor is via [composer](getcomposer.org).
     },
     'http': {
         'host': 'localhost',
-        'port': '1337'
+        'port': 1337
     }
 }
 ```
