@@ -1,5 +1,3 @@
-# Routing Reference
-
 Routes in Fubber Reactor is declared by creating json files in the routes folder you configured in the config file. For every URL you want your application to respond to, a json file must created at the corresponding path in the routes folder.
 
 For example, if you want your application server to handle the URL `http://localhost:1337/hello`, you must create a file `./routes/hello.json`. This file serves as a configuration file for the PHP class that will handle the request. The minimal json file you can create contains only the `class` property:
