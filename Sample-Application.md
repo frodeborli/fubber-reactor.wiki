@@ -28,7 +28,7 @@ Assuming you've successfully installed Fubber Reactor in a working folder and st
     Starting Host Loop
     ```
 
-5. Navigate your browser to `http://localhost:1337/` and you should see very basic error page.
+5. Navigate your browser to `http://localhost:1337/` ([not working?](Host)) and you should see very basic error page.
 
 6. Let's create our first page in the application server, by creating a file named `classes/CounterController.php` with the following contents:
 
@@ -52,4 +52,4 @@ Assuming you've successfully installed Fubber Reactor in a working folder and st
     }
     ```
 
-8. Start your application server (see step 4) and navigate to `http://localhost:1337/hits`. The page should display the number 1, and for every request to that page, you should see that the number increases by one.
+8. Start your application server (see step 4) and navigate to `http://localhost:1337/hits` ([not working?](Host)) . The page should display the number 1, and for every request to that page, you should see that the number increases by one.
