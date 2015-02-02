@@ -48,3 +48,5 @@ Assuming you've successfully installed Fubber Reactor in a working folder and st
         "class": "CounterController"
     }
     ```
+
+8. Start your application server (see step 4) and navigate to `http://localhost:1337/hits`. The page should display the number 1, and for every request to that page, you should see that the number increases by one.
