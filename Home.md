@@ -14,7 +14,7 @@ The simplest way to configure Fubber Reactor is via [composer](getcomposer.org).
 
     `./composer.phar require fubber/reactor:dev-master`
 
-3. Create a config file named fubber-reactor.json containing at least the following:
+3. Create a config file named fubber-reactor.json containing at least the following ([reference](Configuration-Reference)):
 
 ```json
 {
