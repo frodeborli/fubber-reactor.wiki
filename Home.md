@@ -12,23 +12,7 @@ The simplest way to configure Fubber Reactor is via [composer](getcomposer.org).
 
     `./composer.phar require fubber/reactor:dev-master`
 
-3. Create a config file named fubber-reactor.json containing at least the following ([reference](Configuration-Reference)):
-
-```json
-{
-    "app": {
-        "root": "./routes",
-        "prefix": "/",
-        "class": "DefaultApp"
-    },
-    "http": {
-        "host": "localhost",
-        "port": 1337
-    }
-}
-```
-
-4. Start Fubber Reactor
+3. Start Fubber Reactor
 
     `./vendor/bin/fubber-reactor`
 
