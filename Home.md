@@ -16,7 +16,7 @@ The simplest way to configure Fubber Reactor is via [composer](getcomposer.org).
 
     `./vendor/bin/fubber-reactor`
 
-That's it! The default application should be available at the host and port you defined in the config file.
+That's it! Point your browser to http://localhost:1337/ to test ([not working?](https://github.com/frodeborli/fubber-reactor/wiki/Host)). Now, you simply need to create some controllers that will respond to requests on your server.
 
 ## Features
 
